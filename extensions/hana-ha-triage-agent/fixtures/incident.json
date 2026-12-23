@@ -1,0 +1,9 @@
+{
+  "observed_at": "2026-01-01T00:00:00Z",
+  "quorum": false,
+  "fencing_ready": true,
+  "role_consistent": true,
+  "primary_reachable": false,
+  "replication_state": "DISCONNECTED",
+  "lag_seconds": 180
+}
