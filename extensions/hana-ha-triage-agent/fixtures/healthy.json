@@ -1,0 +1,9 @@
+{
+  "observed_at": "2026-01-01T00:00:00Z",
+  "quorum": true,
+  "fencing_ready": true,
+  "role_consistent": true,
+  "primary_reachable": true,
+  "replication_state": "IN_SYNC",
+  "lag_seconds": 8
+}
